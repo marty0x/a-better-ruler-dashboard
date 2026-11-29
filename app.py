@@ -164,12 +164,12 @@ st.sidebar.header("⚙️ Framework Controls")
 # Personal Reality Check Widget in Sidebar
 st.sidebar.markdown("---")
 st.sidebar.subheader("👤 Personal Reality Check")
-user_state = st.sidebar.selectbox("Your State", ["NJ", "MA", "CA", "NY", "TX", "FL", "IL", "VA", "MS", "WY"], index=0)
+user_state = st.sidebar.selectbox("Your State", ["NJ", "MA", "CA", "NY", "TX", "FL", "IL", "KY", "VA", "MS", "WY"], index=0)
 user_income = st.sidebar.number_input("Annual Household Income ($)", min_value=10000, max_value=500000, value=75000, step=2500)
 
 state_benchmarks = {
     'NJ': 139107, 'MA': 164780, 'CA': 152800, 'NY': 156400, 'TX': 108500,
-    'FL': 112400, 'IL': 118200, 'VA': 122500, 'MS': 93750, 'WY': 98500
+    'FL': 112400, 'IL': 118200, 'KY': 95200, 'VA': 122500, 'MS': 93750, 'WY': 98500
 }
 target_budget = state_benchmarks.get(user_state, 120000)
 diff = user_income - target_budget
